@@ -51,7 +51,7 @@ Obravnavane alternative: obvezna polja v Jiri brez AI ter nov sistem za zahtevke
 
 ## Dokumenti
 
-- [`docs/MAOP_predstavitev_teme (1).pptx`](<docs/MAOP_predstavitev_teme (1).pptx>): predstavitev teme
+- [`docs/resources/predstavitev ideje/MAOP_predstavitev_teme (1).pptx`](<docs/resources/predstavitev ideje/MAOP_predstavitev_teme (1).pptx>): predstavitev teme
 - [`docs/rules.md`](docs/rules.md): pravila za preverjanje zahtevkov
 - [`docs/decisions.md`](docs/decisions.md): odločitve
 - [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md): znane omejitve

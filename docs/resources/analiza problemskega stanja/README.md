@@ -15,7 +15,7 @@ Datoteke:
 - [`prejšnja verzija/`](<prejšnja verzija/>): prva, čista verzija (SVG, PNG in skripta
   `generiraj.py`, ki ustvari SVG: `python3 generiraj.py analiza-problemskega-stanja.svg`).
 
-Usmeritve: `docs/analiza_problemskega_stanja.pdf`. Uporabljena sta samo krog in ravna puščica;
+Usmeritve: `docs/resources/analiza_problemskega_stanja.pdf`. Uporabljena sta samo krog in ravna puščica;
 izhodiščni problem je v sredini, vzroki in vzroki vzrokov levo, posledice in posledice posledic
 desno; vsi krogi so enako veliki, puščice tečejo od leve proti desni.
 
